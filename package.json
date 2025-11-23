@@ -1,0 +1,20 @@
+{
+    "name": "self-study-react-hooks",
+    "version": "0.0.1",
+    "private": false,
+    "workspaces": [
+        "packages/*"
+    ],
+    "scripts": {},
+    "devDependencies": {
+        "typescript": "^5.6.3"
+    },
+    "engines": {
+        "node": ">=24"
+    },
+    "dependencies": {
+        "@types/node": "^24.10.1",
+        "path": "^0.12.7",
+        "url": "^0.11.4"
+    }
+}
