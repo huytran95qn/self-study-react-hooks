@@ -1,12 +1,11 @@
-import { UseStateSelfStudy } from "@StateLifecycle/useState"
+import {
+  UseMemoExample,
+  WithoutUseMemoExample
+} from "@StateLifecycle/PerformanceConcurrency/useMemo"
 
 function App() {
   return (
-    <div>
-      <h1>React Hooks Study</h1>
-
-      <UseStateSelfStudy />
-    </div>
+    <UseMemoExample />
   )
 }
 
